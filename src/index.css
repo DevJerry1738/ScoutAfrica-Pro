@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 30% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 16%;
+    --primary: 220 30% 16%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 145 48% 39%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 40 20% 96%;
+    --muted-foreground: 220 10% 45%;
+    --accent: 45 60% 52%;
+    --accent-foreground: 220 30% 16%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 145 48% 39%;
+    --radius: 0.625rem;
+
+    --midnight-navy: #14213D;
+    --pitch-green: #38A169;
+    --gold: #D4AF37;
+    --warm-sand: #F7F5F0;
+    --soft-grey: #F5F5F5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--midnight-navy);
+    background-color: var(--warm-sand);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
